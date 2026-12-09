@@ -29,7 +29,7 @@ Google Gemini API
 - Internet connection (the first run downloads the Whisper model)
 
 ## How to run (Windows)
-1. git clone https://github.com/YOUR_USERNAME/meeting-notes-ai.git
+1. git clone https://github.com/mandalekhasree/meeting-notes-ai.git
 2. cd meeting-notes-ai
 3. python -m venv venv
 4. venv\Scripts\activate
